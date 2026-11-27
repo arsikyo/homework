@@ -1,0 +1,9 @@
+class Monster:
+    def __init__(self, name='Неизвестная тварь', hp=100, dmg=10):
+        self.name = name
+        self.hp = hp
+        self.dmg = dmg
+        print(f'Монстр: {self.name}\nHP: {self.hp}\nDMG: {self.dmg}\n')
+
+dracula = Monster('Дракула', 120, 35)
+lycan = Monster('Люкан', 100, 40)
